@@ -6,6 +6,12 @@ contact_links:
   - name: Discord support
     url: https://discord.gg/rtRs8rhj5u
     about: Get help with the Disc-Tools services.
+  - name: Email support
+    url: mailto:support@disc-tools.de
+    about: Account, Premium or anything that should not be public.
+  - name: Wiki
+    url: https://github.com/Disc-Tools/disc-tools.de/wiki
+    about: Tool docs and FAQ.
   - name: Security reports
     url: https://github.com/Disc-Tools/.github/blob/main/SECURITY.md
     about: Report vulnerabilities privately.
